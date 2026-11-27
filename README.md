@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Iftakharul Islam</h1>
 <h3 align="center">A passionate backend developer from Bangladesh</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=iftakharul-islam" alt="iftakharul-islam" /></a> </p>
-
 - 🔭 I’m currently working on [WordPress Book](wp-book)
 
 - 🌱 I’m currently learning **WordPress Plugin Development**
